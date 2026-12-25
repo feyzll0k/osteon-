@@ -1,0 +1,5 @@
+@import "tailwindcss";
+:root{color-scheme:dark;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);box-sizing:border-box}
+html,body,#root{height:100%;margin:0;background:#0b1424;color:#e6ebf2;font-family:'IBM Plex Sans',system-ui,sans-serif}
+h2,h3{font-family:Spectral,Georgia,serif}
+@layer components{.btn{@apply rounded-md border border-slate-700 px-3 py-1.5 text-sm hover:border-cyan-400 disabled:opacity-40 cursor-pointer}.on{@apply bg-cyan-400 text-slate-950 border-cyan-400}.row{@apply block w-full text-left rounded px-2 py-1 text-sm hover:bg-slate-800 cursor-pointer}}
